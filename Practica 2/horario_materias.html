@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HORARIOS DE MATERIAS</title>
+    <style>
+        body {
+            font-family: serif; 
+            margin: 0;
+            padding: 30px;
+            color: #000;
+            background-color: #fff;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1 {
+            font-family: serif;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        p {
+            font-family: serif;
+            font-size: 15px;
+            margin-top: 0;
+            margin-bottom: 25px;
+            color: #000;
+        }
+
+        .horario-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px; 
+            font-size: 11px; 
+        }
+        .horario-table th,
+        .horario-table td {
+            border: 1px solid black; 
+            padding: 4px; 
+            text-align: left;
+            vertical-align: top;
+            white-space: nowrap; 
+        }
+        .horario-table th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+            text-align: center; 
+            font-size: 12px; 
+        }
+        .horario-table td:first-child {
+            font-weight: bold;
+            background-color: #f9f9f9; 
+            text-align: center;
+        }
+
+        
+        .subtitulo-docentes {
+            font-family: serif;
+            font-size: 15px; 
+            font-weight: bold;
+            margin-top: 40px; 
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+       
+        .docentes-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 11px;
+        }
+        .docentes-table th,
+        .docentes-table td {
+            border: 1px solid black;
+            padding: 4px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .docentes-table th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+            text-align: left; 
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>HORARIOS DE MATERIAS</h1>
+    <p>Este es mi horario del semestre 2026/1</p>
+
+    <table class="horario-table">
+        <thead>
+            <tr>
+                <th></th>
+                <th>LUNES</th>
+                <th>MARTES</th>
+                <th>MIÉRCOLES</th>
+                <th>JUEVES</th>
+                <th>VIERNES</th>
+                <th>SÁBADO</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>7:45-8:30</td><td>Analisis Discreto SIS-342</td><td></td><td>Calculo II MAT-204</td><td>Diseño y Programacion Grafica SIS-313</td><td></td><td></td></tr>
+            <tr><td>8:30-9:15</td><td>Análisis Discreto SIS-342</td><td></td><td>Calculo II MAT-204</td><td>Diseño y Programacion Grafica SIS-313</td><td></td><td></td></tr>
+            <tr><td>9:15-10:00</td><td>Análisis Discreto SIS-342</td><td></td><td>Calculo II MAT-204</td><td>Diseño y Programacion Grafica SIS-313</td><td></td><td></td></tr>
+            <tr><td>10:00-10:45</td><td>Análisis Discreto SIS-342</td><td>Modelos Administrativos SIS-331</td><td>Análisis Discreto SIS-342</td><td></td><td>Modelos Administrativos SIS-331</td><td></td></tr>
+            <tr><td>10:45-11:30</td><td>Calculo II MAT-204</td><td>Modelos Administrativos SIS-331</td><td>Análisis Discreto SIS-342</td><td></td><td>Modelos Administrativos SIS-331</td><td></td></tr>
+            <tr><td>11:30-12:15</td><td>Calculo II MAT-204</td><td>Modelos Administrativos SIS-331 (CHOQUE FIS-205)</td><td>Análisis Discreto SIS-342</td><td></td><td>Modelos Administrativos SIS-331</td><td></td></tr>
+            <tr><td>12:15-13:00</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>13:15-14:00</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>14:00-14:45</td><td>Fisica I FIS-205</td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>14:45-15:30</td><td>Fisica I FIS-205</td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>15:30-16:15</td><td>Fisica I FIS-205</td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>16:15-17:00</td><td></td><td></td><td>Laboratorio FIS-102</td><td></td><td>Diseño y Programacion Grafica SIS-313</td><td></td></tr>
+            <tr><td>17:00-17:45</td><td></td><td></td><td>Laboratorio FIS-102</td><td></td><td>Diseño y Programacion Grafica SIS-313</td><td></td></tr>
+            <tr><td>17:45-18:30</td><td></td><td></td><td>Laboratorio FIS-102</td><td></td><td>Diseño y Programacion Grafica SIS-313</td><td></td></tr>
+            <tr><td>18:30-19:15</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>19:15-20:00</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>20:00-20:45</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+    </table>
+
+    <h2 class="subtitulo-docentes">DOCENTES DE MIS MATERIAS</h2>
+    <table class="docentes-table">
+        <thead>
+            <tr>
+                <th>NOMBRE DEL DOCENTE</th>
+                <th>MATERIA</th>
+                <th>SIGLA</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1 Choque Gutierrez Juan Jose</td><td>Analisis Discreto</td><td>SIS-342</td></tr>
+            <tr><td>2 Velarde Flores Kimberly Luz</td><td>Modelos Administrativos</td><td>SIS-331</td></tr>
+            <tr><td>3 Mamani Huanaco Elias</td><td>Fisica I</td><td>FIS-205</td></tr>
+            <tr><td>4 Pozo Hidalgo Ruth</td><td>Calculo II</td><td>MAT-204</td></tr>
+            <tr><td>5 Choque Matos Javier</td><td>Diseño y Programacion Grafica</td><td>SIS-313</td></tr>
+            <tr><td>6 Ruben Huallpa Santos</td><td>Laboratorio</td><td>FIS-102</td></tr>
+            <tr><td>7</td><td></td><td></td></tr>
+        </tbody>
+    </table>
+    <div class="back-limk">
+        <a href="index.html">VOLVER A MI HORARIO</a>
+    </div>
+
+</body>
+</html>

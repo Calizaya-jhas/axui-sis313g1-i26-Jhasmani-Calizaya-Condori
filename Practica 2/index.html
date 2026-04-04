@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRÁCTICA N2 - GIT, GITHUB Y HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f4f4f4;
+            color: #000;
+        }
+        .header {
+            border: 2px solid #000;
+            padding: 15px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            width: 130px;
+            height: auto;
+            object-fit: contain;
+        }
+        .title {
+            text-align: center;
+            flex: 1;
+            padding: 0 20px;
+        }
+        .title h1 {
+            margin: 4px 0;
+            font-size: 19px;
+            line-height: 1.2;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            background: white;
+        }
+        td, th {
+            border: 1px solid #000;
+            padding: 8px 10px;
+            font-size: 14.5px;
+        }
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 10px;
+            background: #e6e6e6;
+            border: 1px solid #000;
+            margin-top: 5px;
+        }
+        .question {
+            margin: 20px 0 8px 0;
+            font-size: 15px;
+            font-weight: bold;
+        }
+        .answer {
+            margin-left: 20px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-size: 14.5px;
+        }
+        .footer-info {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <!-- Logo Izquierdo: Escudo UATF -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Escudo_Universidad_Aut%C3%B3noma_Tom%C3%A1s_Fr%C3%ADas.png" 
+         alt="Escudo UATF" class="logo">
+
+    <div class="title">
+        <h1>UNIVERSIDAD AUTÓNOMA “TOMÁS FRÍAS”</h1>
+        <h1>INGENIERÍA DE SISTEMAS</h1>
+    </div>
+
+    <!-- Logo Derecho: Escudo UATF (igual que el izquierdo) -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Escudo_Universidad_Aut%C3%B3noma_Tom%C3%A1s_Fr%C3%ADas.png" 
+         alt="Escudo UATF" class="logo">
+</div>
+
+<table>
+    <tr>
+        <td><strong>ESTUDIANTE:</strong></td>
+        <td colspan="3"><strong>Jhasmani Calizaya Condori</strong></td>
+    </tr>
+    <tr>
+        <td><strong>DOCENTE:</strong></td>
+        <td>Ing. Choque Matos Javier</td>
+        <td><strong>MATERIA:</strong></td>
+        <td>SIS-313 G1</td>
+    </tr>
+    <tr>
+        <td><strong>AUXILIAR:</strong></td>
+        <td>Univ. Alex Sander Lopez Orcko</td>
+        <td><strong>FECHA:</strong></td>
+        <td>29/03/2026</td>
+        <td><strong>PRÁCTICA N. 2</strong></td>
+    </tr>
+</table>
+
+<div class="section-title">PRÁCTICA N2 – GIT, GITHUB Y HTML</div>
+
+<div class="question">1. ¿Qué es una rama (branch) en Git y para qué sirve?</div>
+<div class="answer">
+    <strong>Respuesta:</strong><br><br>
+    Una rama (branch) en Git es una versión paralela del repositorio que permite desarrollar nuevas funcionalidades, corregir errores o experimentar sin afectar la rama principal (main). Sirve para trabajar de forma aislada y facilitar la colaboración en equipo.
+</div>
+
+<div class="question">2. ¿Cómo se crea y se cambia entre ramas en Git?</div>
+<div class="answer">
+    <strong>Respuesta:</strong><br><br>
+    • Crear rama: <strong>git branch nombre-rama</strong><br>
+    • Crear y cambiar: <strong>git checkout -b nombre-rama</strong> o <strong>git switch -c nombre-rama</strong><br>
+    • Cambiar de rama: <strong>git checkout nombre-rama</strong> o <strong>git switch nombre-rama</strong>
+</div>
+
+<div class="question">3. ¿Cuál es la diferencia entre la rama main y otras ramas?</div>
+<div class="answer">
+    <strong>Respuesta:</strong><br><br>
+    La rama <strong>main</strong> es la rama principal y estable del proyecto (código listo para producción). Las otras ramas son temporales y se utilizan para desarrollar nuevas características o correcciones.
+</div>
+
+<div class="question">4. ¿Cómo se combinan ramas en Git (merge)?</div>
+<div class="answer">
+    <strong>Respuesta:</strong><br><br>
+    1. Ir a la rama destino: <strong>git checkout main</strong><br>
+    2. Fusionar: <strong>git merge nombre-rama</strong><br>
+    Si hay conflictos, resolverlos manualmente.
+</div>
+
+<div class="question">5. ¿Qué problemas pueden ocurrir al trabajar con ramas (conflictos) y cómo se resuelven?</div>
+<div class="answer">
+    <strong>Respuesta:</strong><br><br>
+    El problema más común son los <strong>conflictos de merge</strong> (cuando dos ramas modifican la misma línea).<br><br>
+    <strong>Resolución:</strong><br>
+    1. Editar el archivo y eliminar los marcadores de conflicto.<br>
+    2. Guardar.<br>
+    3. <strong>git add archivo</strong><br>
+    4. <strong>git commit</strong>
+</div>
+
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MI HORARIO</title>
+    <style>
+        body {
+            font-family: serif; /* Fuente genérica, a menudo Times New Roman o similar en navegadores */
+            margin: 0;
+            padding: 30px; /* Un poco de padding como en la imagen */
+            color: #000; /* Texto negro */
+            background-color: #fff; /* Fondo blanco */
+            -webkit-font-smoothing: antialiased; /* Mejorar la visualización de la fuente */
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1 {
+            font-family: serif; /* Mantener fuente serif para el título */
+            font-size: 24px; /* Tamaño de fuente para que se parezca al de la imagen */
+            font-weight: bold; /* Negrita */
+            margin-top: 0;
+            margin-bottom: 5px; /* Espacio entre título y subtítulo */
+            text-transform: uppercase; /* Todo en mayúsculas como en la imagen */
+        }
+
+        p {
+            font-family: serif;
+            font-size: 15px; /* Tamaño de fuente para el párrafo */
+            margin-top: 0;
+            margin-bottom: 25px; /* Espacio antes de la lista */
+            color: #000;
+        }
+
+        ul {
+            list-style-type: disc; /* Usar viñetas de disco estándar */
+            margin-left: 20px; /* Margen a la izquierda para las viñetas */
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px; /* Espacio entre los elementos de la lista */
+        }
+
+        ul li a {
+            font-family: serif;
+            font-size: 15px; /* Tamaño de fuente para los enlaces */
+            color: #0000EE; /* Color de enlace azul por defecto del navegador */
+            text-decoration: underline; /* Subrayado por defecto del navegador */
+        }
+
+        ul li a:hover {
+            color: #551A8B; /* Color de enlace visitado/hover por defecto */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>MI HORARIO</h1>
+    <p>Este es mi horario de la gestión 2026 semestre 1 =D</p>
+
+    <ul>
+        <li><a href="horario_materias.html">HORARIO DE MATERIAS</a></li>
+        <li><a href="horario_auxiliatura.html">HORARIO DE AUXILIATURA</a></li>
+    </ul>
+
+</body>
+</html>
